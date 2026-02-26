@@ -25,7 +25,7 @@ npm -v
 ### 1. Cloner le dépôt (ou extraire l'archive)
 
 ```bash
-git clone <url-du-repo>
+git clone https://github.com/Idlemast/protein_intake
 cd protein-intake
 ```
 
