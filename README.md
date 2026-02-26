@@ -41,6 +41,12 @@ cd protein-intake
 npm install
 ```
 
+Si ça ne marche pas, forcez la commande avec 
+
+```bash
+npm install --force
+```
+
 ### 3. Lancer le projet en mode développement
 
 ```bash
