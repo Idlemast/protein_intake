@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+#root {
+  margin: 2rem auto;
+  padding: 2rem;
+}
+
+body {
+    background-image: conic-gradient(from 45deg at 50% 50%, #dac89a 90deg,transparent 90deg 180deg, #dac89a 180deg 270deg, transparent 270deg);
+    background-size: 54px 54px;
+    background-color: #89709e;
+    
+}
+
+.bento-block {
+    background-color: transparent;
+    backdrop-filter: blur(15px);
+    background-image: linear-gradient(
+        120deg,
+        rgba(255, 255, 255, 0.3),
+        rgba(0, 0, 0, 0.2),
+    );
+    background-size : 30px;
+    border-radius: 12px;
+    border: black 2px solid;
+}
